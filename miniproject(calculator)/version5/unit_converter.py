@@ -9,50 +9,50 @@ def km_to_miles(k):
     else:
         print("Invalid length.")
         return None
-
-while True:
-    print("===== Simple Converter =====")
-    print()
-    print("1. Celcius to Fahrenheit.")
-    print("2. Kilometer to Mile.")
-    print("3. Quit")  
-
-    try:
-        choice = int(input("Enter your choice (1-3): "))
+def menu():
+    while True:
+        print("===== Simple Converter =====")
         print()
+        print("1. Celcius to Fahrenheit.")
+        print("2. Kilometer to Mile.")
+        print("3. Quit")  
 
-        if choice == 3:
-            print("Thank you for using the Converter!")
-            break
+        try:
+            choice = int(input("Enter your choice (1-3): "))
+            print()
 
-        elif choice == 1:
-            celcius = float(input("Celcius Temperature: "))
-            fahrenheit = celsius_to_fahrenheit(celcius)
+            if choice == 3:
+                print("Thank you for using the Converter!")
+                break
 
-            if fahrenheit is not None:
-                print("Fahrenheit Temperature",fahrenheit)
+            elif choice == 1:
+                celcius = float(input("Celcius Temperature: "))
+                fahrenheit = celsius_to_fahrenheit(celcius)
 
-        elif choice == 2:
-            length = float(input("Distance in kilometers: "))
-            mile = km_to_miles(length)
+                if fahrenheit is not None:
+                    print("Fahrenheit Temperature",fahrenheit)
 
-            if mile is not None:
-                print("Distance in miles:", mile)
+            elif choice == 2:
+                length = float(input("Distance in kilometers: "))
+                mile = km_to_miles(length)
 
-        else:
-            print("Error: Invalid choice. Please select a valid option.")
+                if mile is not None:
+                    print("Distance in miles:", mile)
+
+            else:
+                print("Error: Invalid choice. Please select a valid option.")
+                continue
+
+        except ValueError:
+            print("Please enter a valid number.")
             continue
 
-    except ValueError:
-        print("Please enter a valid number.")
-        continue
+        continue_calculation = input(
+            "Do you want to perform another conversion? (y/n): ")
 
-    continue_calculation = input(
-        "Do you want to perform another conversion? (y/n): ")
-
-    if continue_calculation.lower() != "y":
-        print("Thank you for using the converter!")
-        break
+        if continue_calculation.lower() != "y":
+            print("Thank you for using the converter!")
+            break
 
 
 

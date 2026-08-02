@@ -15,13 +15,16 @@ while True:
             break
 
         elif choice == 1:
-            import arithmetic
-            arithmetic.menu()
+            import arithmetic1
+            arithmetic1.menu()
+            
         elif choice == 2:
             import unit_converter
+            unit_converter.menu()
 
         elif choice == 3:
             import geometry_calculator
+            geometry_calculator.menu()
 
         else:
             print("Error: Invalid choice. Please select a valid option.")
