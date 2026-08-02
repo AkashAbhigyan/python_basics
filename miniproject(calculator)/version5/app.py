@@ -16,7 +16,7 @@ while True:
 
         elif choice == 1:
             import arithmetic
-
+            arithmetic.menu()
         elif choice == 2:
             import unit_converter
 
