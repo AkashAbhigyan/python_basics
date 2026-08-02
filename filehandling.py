@@ -2,7 +2,7 @@ file = open('D:\Learning\Github\simple.txt')
 print(file.read())
 file.close()
 
-file = open('D:\Learning\Github\simple.txt', "r")
+file = open('D:\Learning\Github\simple.txt', "r")  
 print(file.readline())
 file.close()
 

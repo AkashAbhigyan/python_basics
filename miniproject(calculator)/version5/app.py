@@ -17,7 +17,6 @@ while True:
         elif choice == 1:
             import arithmetic
 
-
         elif choice == 2:
             import unit_converter
 

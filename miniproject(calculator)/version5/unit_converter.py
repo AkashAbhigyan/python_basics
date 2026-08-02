@@ -4,7 +4,7 @@ def celsius_to_fahrenheit(c):
 
 def km_to_miles(k):
     if k >= 0:
-        m = 1.60934*k
+        m = k * 0.621371
         return m
     else:
         print("Invalid length.")
@@ -33,11 +33,11 @@ while True:
                 print("Fahrenheit Temperature",fahrenheit)
 
         elif choice == 2:
-            length = float(input("Length in kilometer: "))
+            length = float(input("Distance in kilometers: "))
             mile = km_to_miles(length)
 
             if mile is not None:
-                print("Area of the rectangle:", mile)
+                print("Distance in miles:", mile)
 
         else:
             print("Error: Invalid choice. Please select a valid option.")

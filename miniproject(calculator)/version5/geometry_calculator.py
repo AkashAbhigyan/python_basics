@@ -1,6 +1,8 @@
+import math
+
 def area_circle(r):
     if r > 0:
-        return 3.14 * r**2
+        return math.pi * r**2
     else:
         print("Invalid radius.")
         return None
