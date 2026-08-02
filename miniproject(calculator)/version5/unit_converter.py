@@ -51,7 +51,7 @@ def menu():
             "Do you want to perform another conversion? (y/n): ")
 
         if continue_calculation.lower() != "y":
-            print("Thank you for using the converter!")
+            print("Return to the main menu.")
             break
 
 

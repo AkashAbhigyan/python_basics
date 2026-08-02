@@ -62,7 +62,7 @@ def menu():
 
         continue_calculation = input("Do you want to perform another arithmetic calculation? (y/n): ")
         if continue_calculation.lower() != 'y':
-            print("Thank you for using the arithmetic calculator!")
+            print("Return to the main menu.")
             break
 if __name__ == "__main__":
     menu()

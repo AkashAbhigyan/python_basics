@@ -58,7 +58,7 @@ def menu():
             "Do you want to perform another area calculation? (y/n): ")
 
         if continue_calculation.lower() != "y":
-            print("Thank you for using the area calculator!")
+            print("Return to the main menu.")
             break
 
 

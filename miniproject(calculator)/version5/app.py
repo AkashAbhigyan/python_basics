@@ -1,3 +1,7 @@
+import arithmetic
+import unit_converter
+import geometry_calculator
+
 while True:
     print("===== Simple Calculator =====")
     print()
@@ -7,7 +11,7 @@ while True:
     print("4. Quit")
 
     try:
-        choice = int(input("Enter your choice (1-3): "))
+        choice = int(input("Enter your choice (1-4): "))
         print()
 
         if choice == 4:
@@ -15,15 +19,12 @@ while True:
             break
 
         elif choice == 1:
-            import arithmetic1
-            arithmetic1.menu()
+            arithmetic.menu()
             
         elif choice == 2:
-            import unit_converter
             unit_converter.menu()
 
         elif choice == 3:
-            import geometry_calculator
             geometry_calculator.menu()
 
         else:
@@ -33,10 +34,3 @@ while True:
     except ValueError:
         print("Please enter a valid number.")
         continue
-
-    continue_calculation = input(
-        "Do you want to perform another calculation? (y/n): ")
-
-    if continue_calculation.lower() != "y":
-        print("Thank you for using the calculator!")
-        break
