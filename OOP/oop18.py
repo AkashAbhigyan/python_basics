@@ -59,6 +59,3 @@ class Manager(Employ):
       
 employ = Manager("Akash",32,"DOI")
 employ.display_details()
-
-
-    
