@@ -3,22 +3,36 @@ import string
 
 lowercase = string.ascii_lowercase
 uppercase = string.ascii_uppercase
-symbols = string.punctuation
 numbers = string.digits
+symbols = string.punctuation
 
-random_lowercase = random.choices(lowercase)
-random_uppercase = random.choices(uppercase)
-random_symbol = random.choices(symbols)
-random_digit = random.choices(numbers)
+length = int(input("Password length: "))
+include_uppercase = input("Include uppercase letters? (y/n): ").lower()
+include_numbers = input("Include numbers? (y/n): ").lower()
+include_symbols = input("Include symbols? (y/n): ").lower()
+include_lowercase = input("Include lowercase letters? (y/n): ").lower()
 
-char = lowercase + uppercase + symbols + numbers
-password_char = ""
+characters = ""
 
-length = int(input("Enter the length of the password:"))
-inc_up = input("Include uppercase?(y/n): ")
-inc_low = input("Include lowercase?(y/n): ")
-inc_sym = input("Include symbol?(y/n): ")
-inc_dig = input("Include numbers?(y/n): ")
+if include_uppercase == "y":
+    characters += uppercase
 
-if inc_up == "y":
-    uppercase += string.ascii_uppercase
+if include_numbers == "y":
+    characters += numbers
+
+if include_symbols == "y":
+    characters += symbols
+
+if include_lowercase == "y":
+    characters += lowercase
+
+if not characters:
+    print("No character types selected! Please select at least one character type.")
+    exit()
+
+password = ""
+
+for _ in range(length):
+    password += random.choice(characters)
+
+print(f"Generated password: {password}")
